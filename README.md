@@ -11,3 +11,6 @@ Built with Python and Streamlit.
 pip install -r requirements.txt
 
 streamlit run app.py
+
+## Live Demo
+https://ekpqhvnedxqpvab2kaojwo.streamlit.app/
