@@ -5,7 +5,7 @@ Streamlit application implementing Matrix Chain Multiplication using Dynamic Pro
 Finds minimum scalar multiplications,
 Displays optimal parenthesization,
 Shows DP Cost Table,
-Built with Python and Streamlit,
+Built with Python and Streamlit.
 
 ## Run
 pip install -r requirements.txt
